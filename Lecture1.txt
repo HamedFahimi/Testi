@@ -1,0 +1,19 @@
+Introduction to Computer Science Lecture 1: What Is Computer Science?
+
+Computer science is the study of computation, algorithms, and
+information.
+
+In this course, we will explore: 1. What computers do and how they
+represent information. 2. How algorithms solve problems. 3. How
+programming languages express instructions. 4. How software is designed,
+tested, and improved.
+
+A simple example A recipe is a sequence of instructions for preparing a
+meal. An algorithm is similar: it is a finite, ordered set of steps for
+solving a problem.
+
+Discussion question Can you think of an everyday activity that could be
+described as an algorithm?
+
+Course note This is the first version of the lecture file. We will use
+it to practise tracking changes with Git.
