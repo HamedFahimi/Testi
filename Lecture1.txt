@@ -16,4 +16,4 @@ Discussion question Can you think of an everyday activity that could be
 described as an algorithm?
 
 Course note This is the first version of the lecture file. We will use
-it to practise tracking changes with Git.
+it to practice tracking changes with Git.
