@@ -15,5 +15,14 @@ solving a problem.
 Discussion question Can you think of an everyday activity that could be
 described as an algorithm?
 
+Another example: Finding the largest number
+
+Suppose we have three numbers: 12, 7, and 25.
+
+1. Assume that 12 is the largest number.
+2. Compare 7 with 12. It is smaller.
+3. Compare 25 with 12. It is larger.
+4. Therefore, the largest number is 25.
+
 Course note This is the first version of the lecture file. We will use
 it to practice tracking changes with Git.
