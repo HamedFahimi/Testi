@@ -8,9 +8,20 @@ represent information. 2. How algorithms solve problems. 3. How
 programming languages express instructions. 4. How software is designed,
 tested, and improved.
 
-A simple example A recipe is a sequence of instructions for preparing a
-meal. An algorithm is similar: it is a finite, ordered set of steps for
-solving a problem.
+A simple example An example: Finding the largest number
+
+Suppose we have three numbers: 12, 7, and 25.
+
+We can find the largest number by following these steps:
+
+1. Start by assuming that 12 is the largest.
+2. Compare 7 with 12. Keep 12 as the largest.
+3. Compare 25 with 12. Now 25 is the largest.
+4. The answer is 25.
+
+These steps form an algorithm because they describe
+a systematic procedure for solving a problem.
+
 
 Discussion question Can you think of an everyday activity that could be
 described as an algorithm?
